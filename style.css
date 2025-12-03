@@ -1,0 +1,30 @@
+main,header,footer,h1,h3{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family:arial,sans-serif;
+    padding: 10rem;
+   
+}
+
+header{
+    background-color: bisque;
+    color: black;
+    padding: 2rem;
+    text-align: center;
+}
+footer{
+    background-color: bisque;
+    color: black;
+    padding: 2rem;
+    text-align: center;
+}
+.profile{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding: 5rem;
+    justify-content: space-between;
+}
+
